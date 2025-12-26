@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>UNIÃO — BRIEFING DE OPERAÇÃO</title>
+
+<style>
+  :root {
+    --bg-main: #05080f;
+    --bg-panel: #0b1220;
+    --border-accent: #1fa3ff;
+    --text-main: #d9e2f1;
+    --text-muted: #7a8ca6;
+    --text-warning: #ff4c4c;
+    --text-highlight: #7fffd4;
+    --mono: "Courier New", monospace;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    margin: 0;
+    background: radial-gradient(circle at top, #0b1220 0%, #05080f 60%);
+    color: var(--text-main);
+    font-family: var(--mono);
+    letter-spacing: 0.04em;
+  }
+
+  .terminal {
+    max-width: 900px;
+    margin: 40px auto;
+    background: linear-gradient(180deg, #0b1220, #05080f);
+    border: 1px solid var(--border-accent);
+    box-shadow: 0 0 30px rgba(31,163,255,0.15);
+    padding: 28px 32px;
+  }
+
+  .header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid rgba(31,163,255,0.3);
+    padding-bottom: 12px;
+    margin-bottom: 24px;
+  }
+
+  .header h1 {
+    font-size: 1.2rem;
+    color: var(--text-highlight);
+    margin: 0;
+  }
+
+  .header span {
+    font-size: 0.75rem;
+    color: var(--text-muted);
+  }
+
+  .block {
+    margin-bottom: 22px;
+  }
+
+  .label {
+    color: var(--text-muted);
+    font-size: 0.7rem;
+    margin-bottom: 6px;
+  }
+
+  .content {
+    font-size: 0.85rem;
+    line-height: 1.7;
+  }
+
+  .alert {
+    border-left: 3px solid var(--text-warning);
+    padding-left: 12px;
+    color: var(--text-warning);
+    font-size: 0.8rem;
+    margin: 24px 0;
+  }
+
+  .divider {
+    height: 1px;
+    background: linear-gradient(to right, transparent, var(--border-accent), transparent);
+    margin: 26px 0;
+  }
+
+  .footer {
+    text-align: center;
+    font-size: 0.65rem;
+    color: var(--text-muted);
+    margin-top: 20px;
+  }
+
+  .glitch {
+    color: var(--text-highlight);
+    text-shadow: 0 0 4px rgba(127,255,212,0.6);
+  }
+</style>
+</head>
+
+<body>
+
+<div class="terminal">
+
+  <div class="header">
+    <h1>UNIÃO — CANAL PRIORITÁRIO</h1>
+    <span>PROTOCOLO ADMINISTRADOR · 5014u</span>
+  </div>
+
+  <div class="block">
+    <div class="label">STATUS DO SISTEMA</div>
+    <div class="content">
+      Canal ativado.<br>
+      Autorização validada.<br>
+      <span class="glitch">NÍVEL DE ACESSO: ADMINISTRADOR DA UNIÃO</span>
+    </div>
+  </div>
+
+  <div class="divider"></div>
+
+  <div class="block">
+    <div class="label">CONTEXTO</div>
+    <div class="content">
+      Em meio ao percurso tradicional dos Lancers — retornando de missões,
+      aguardando novas designações ou resolvendo assuntos pessoais — um evento
+      sem precedentes é registrado.
+      <br><br>
+      O canal de comunicação priorizada da União é ativado com um sinal sonoro
+      não catalogado em protocolos operacionais conhecidos.
+    </div>
+  </div>
+
+  <div class="block">
+    <div class="label">ORIGEM DA TRANSMISSÃO</div>
+    <div class="content">
+      Administrador da União.<br>
+      Referência restrita à academia e a relatos de veteranos de frente.
+    </div>
+  </div>
+
+  <div class="divider"></div>
+
+  <div class="block">
+    <div class="label">DESIGNAÇÃO</div>
+    <div class="content">
+      Pacotes de dados criptografados são decodificados exclusivamente
+      para os sistemas do mecha e para o computador central da União.
+      <br><br>
+      A transmissão não solicita.
+      <br>
+      Ela designa.
+    </div>
+  </div>
+
+  <div class="block">
+    <div class="label">OBJETIVO DA OPERAÇÃO</div>
+    <div class="content">
+      Responder a um sinal de socorro originado da
+      <strong>Landmark Colonial</strong>,
+      subsidiária da <strong>Smith-Shimano Corpro</strong>.
+      <br><br>
+      Localização:
+      terceiro planeta da estrela <strong>Ardennes</strong>,
+      <strong>Hercynia</strong>,
+      quarto anel do espaço da União —
+      <strong>Linha Atlas</strong>.
+    </div>
+  </div>
+
+  <div class="alert">
+    A operação exige sutileza absoluta.<br>
+    Divulgação não autorizada implicará sanções diretas.
+  </div>
+
+  <div class="divider"></div>
+
+  <div class="block">
+    <div class="label">ORDENS</div>
+    <div class="content">
+      Dirijam-se imediatamente a <strong>O Berço</strong>,
+      capital da União.
+      <br><br>
+      Uma nave militar de prioridade máxima aguarda
+      para a travessia do
+      <strong>Portal Lampejo da Linha Andes</strong>.
+      <br><br>
+      Informações adicionais serão liberadas no local.<br>
+      Parceiros de operação serão designados.
+    </div>
+  </div>
+
+  <div class="footer">
+    A União observou.<br>
+    Agora, a União age.
+  </div>
+
+</div>
+
+</body>
+</html>
